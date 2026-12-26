@@ -1,8 +1,4 @@
 # Hi, I'm Khyle!
-# Hi, I'm Khyle!
-=======
-# Hi, I'm Khyle
->>>>>>> Stashed changes
 
 **Data analyst · business intelligence · marketing analytics**
 MS Business Analytics candidate at Pepperdine Graziadio (Aug 2027)
