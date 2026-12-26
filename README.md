@@ -1,7 +1,7 @@
 # Hi, I'm Khyle!
 
 **Data analyst · business intelligence · marketing analytics**
-MS Business Analytics candidate at Pepperdine Graziadio (Aug 2027)
+MS Business Analytics candidate at Pepperdine Graziadio
 
 I turn messy business data into clear answers and dashboards that decision-makers actually use. I build the full pipeline: cleaning and modeling the data in SQL and Python, testing what's real with statistics, and presenting it so the next step is obvious. My background in marketing and design means my work is built to be read, not just run.
 
