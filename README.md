@@ -1,4 +1,4 @@
-# Hi, I'm Khyle 👋
+# Hi, I'm Khyle!
 
 **Marketing & data analyst** · MS Business Analytics candidate at Pepperdine Graziadio (Aug 2027)
 
